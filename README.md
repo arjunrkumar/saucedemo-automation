@@ -22,6 +22,18 @@ An end-to-end automated test suite for [saucedemo.com](https://www.saucedemo.com
 | **Checkout** | 5 | Full happy-path checkout, missing first/last name, missing postal code, order total math validation (subtotal + tax = total) |
 | **Broken user regression (`problem_user`)** | 4 | Documents known sort bugs (price ascending/descending, name Z-A) using `test.fail()`; confirms name A-Z sort still works correctly |
 
+## API Testing
+
+In addition to UI automation, this repo includes API-level tests against a public REST API (JSONPlaceholder), covering full CRUD operations:
+
+| Test | Method | What's verified |
+|---|---|---|
+| Get existing post | GET | Status 200, correct fields present |
+| Get non-existent post | GET | Status 404 |
+| Create post | POST | Status 201, response reflects submitted data |
+| Update post | PUT | Status 200, updated fields reflected |
+| Delete post | DELETE | Status 200 |
+
 ## Project Structure
 
 ```
