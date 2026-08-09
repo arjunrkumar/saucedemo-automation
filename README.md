@@ -2,7 +2,7 @@
 
 ![Playwright Tests](https://github.com/arjunrkumar/saucedemo-automation/actions/workflows/playwright.yml/badge.svg)
 
-An end-to-end automated test suite for [saucedemo.com](https://www.saucedemo.com), built with **Playwright** and **JavaScript**, using the **Page Object Model (POM)** design pattern. This project was built from scratch as a hands-on learning exercise transitioning from 4 years of manual QA into automation testing.
+An end-to-end automated test suite for [saucedemo.com](https://www.saucedemo.com), built with **Playwright** and **JavaScript**, using the **Page Object Model (POM)** design pattern to execute parallelized regression workflows.
 
 ## Tech Stack
 
